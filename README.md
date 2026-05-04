@@ -60,3 +60,6 @@ Checks 8 conditions every evening. Sends an HTML email when something important 
 5 clients risk-scored by XGBoost
 7 live alerts fired and logged
 5 Excel reports auto-generated and emailed
+
+
+![FinFlow 360 Live Alert Email](alert_email.png)
